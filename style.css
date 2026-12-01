@@ -198,7 +198,6 @@ footer.site a{color:#fff}
 @media (max-width:800px){.fgrid{grid-template-columns:1fr}}
 .draftbar{position:relative;z-index:60;background:var(--accent);color:var(--navy);text-align:center;font-size:14px;font-weight:600;padding:6px 16px}
 body.has-hero .draftbar{position:fixed;top:0;left:0;right:0}
-body.has-hero header.site.over{top:33px}
 
 /* membership */
 .tiers{display:grid;gap:18px;margin-top:8px}
